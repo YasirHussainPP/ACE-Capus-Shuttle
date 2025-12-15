@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "ace-capus-shuttle-client-side-solution",
+    "id": "6ba7f7c2-8ed7-40ce-8b0b-58469cd189b5",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "ace-capus-shuttle description"
+      },
+      "longDescription": {
+        "default": "ace-capus-shuttle description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "ace-capus-shuttle Feature",
+        "description": "The feature that activates elements of the ace-capus-shuttle solution.",
+        "id": "c9a48bf8-8f16-442b-86b5-9593692360d4",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/ace-capus-shuttle.sppkg"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.20.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "ace-capus-shuttle",
+    "libraryId": "6ba7f7c2-8ed7-40ce-8b0b-58469cd189b5",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "ace-capus-shuttle",
+    "solutionShortDescription": "ace-capus-shuttle description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "adaptiveCardExtension",
+    "aceTemplateType": "Generic"
+  }
+}
